@@ -60,6 +60,10 @@
 - [29 Memory Benchmarks](https://github.com/NirDiamant/Agent_Memory_Techniques/tree/main/all_techniques/29_memory_benchmarks_LoCoMo): LoCoMo and LongMemEval. Long-conversation benchmarks for memory systems.
 - [30 Production Memory Patterns](https://github.com/NirDiamant/Agent_Memory_Techniques/tree/main/all_techniques/30_production_memory_patterns): Tiered hot/warm/cold storage, PII scanning, observability, cost guardrails.
 
+## Hosted Postgres Backend (31)
+
+- [31 Floo Postgres Memory](https://github.com/NirDiamant/Agent_Memory_Techniques/tree/main/all_techniques/31_floo_postgres_memory): Vector and episodic memory in Floo managed Postgres with pgvector. User-scoped, persistent across sessions.
+
 ## Optional
 
 - [Decision Tree](https://github.com/NirDiamant/Agent_Memory_Techniques/blob/main/images/decision_tree.svg): Visual picker that maps user goals to specific techniques.
