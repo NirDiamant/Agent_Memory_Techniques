@@ -249,6 +249,14 @@ Measure your memory. Then ship it.
 | 29 | [Memory Benchmarks (LoCoMo)](all_techniques/29_memory_benchmarks_LoCoMo/) | Run your memory against LoCoMo and LongMemEval benchmarks. See how it does over long conversations. | ✅ [Notebook](all_techniques/29_memory_benchmarks_LoCoMo/memory_benchmarks_locomo.ipynb) · [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NirDiamant/Agent_Memory_Techniques/blob/main/all_techniques/29_memory_benchmarks_LoCoMo/memory_benchmarks_locomo.ipynb) |
 | 30 | [Production Memory Patterns](all_techniques/30_production_memory_patterns/) | Run memory at scale. Caching, TTLs (time-to-live), sharding, backups, GDPR, and observability. | ✅ [Notebook](all_techniques/30_production_memory_patterns/production_memory_patterns.ipynb) · [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NirDiamant/Agent_Memory_Techniques/blob/main/all_techniques/30_production_memory_patterns/production_memory_patterns.ipynb) |
 
+### Hosted Postgres Backend (Technique 31)
+
+A product-backed variant of technique 06. The store moves from memory into hosted Postgres.
+
+| # | Technique | Description | Notebook |
+|---|-----------|-------------|----------|
+| 31 | [Floo Postgres Memory](all_techniques/31_floo_postgres_memory/) | Store vector and episodic memory in Floo managed Postgres with pgvector. Memory survives restarts and stays scoped by user. | ✅ [Notebook](all_techniques/31_floo_postgres_memory/floo_postgres_memory.ipynb) · [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NirDiamant/Agent_Memory_Techniques/blob/main/all_techniques/31_floo_postgres_memory/floo_postgres_memory.ipynb) |
+
 ---
 
 ## 🎯 Learning Paths
