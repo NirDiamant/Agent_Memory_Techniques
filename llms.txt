@@ -1,6 +1,6 @@
 # Agent Memory Techniques
 
-> A hands-on cookbook for agent memory in Large Language Model (LLM) applications. 30 runnable Jupyter notebooks covering every major memory pattern: short-term conversation buffers, long-term storage, cognitive architectures, retrieval patterns, frameworks (Mem0, Letta/MemGPT, Zep, Graphiti), and production deployment. Each notebook is paired with a sub-README that explains the technique, when to use it, its limitations, and a per-technique architecture diagram. The repository is licensed Apache 2.0.
+> A hands-on cookbook for agent memory in Large Language Model (LLM) applications. 31 runnable Jupyter notebooks covering every major memory pattern: short-term conversation buffers, long-term storage, cognitive architectures, retrieval patterns, frameworks (Mem0, Letta/MemGPT, Zep, Graphiti), and production deployment. Each notebook is paired with a sub-README that explains the technique, when to use it, its limitations, and a per-technique architecture diagram. The repository is licensed Apache 2.0.
 
 ## Core Documents
 
@@ -9,7 +9,7 @@
 - [CONTRIBUTING](https://github.com/NirDiamant/Agent_Memory_Techniques/blob/main/.github/CONTRIBUTING.md): How to add a technique, the pre-PR checklist, and the helper module reference.
 - [ROADMAP](https://github.com/NirDiamant/Agent_Memory_Techniques/blob/main/ROADMAP.md): Current state and upcoming work.
 - [Glossary](https://github.com/NirDiamant/Agent_Memory_Techniques/blob/main/docs/glossary.md): Definitions for every technical term used across the techniques.
-- [Learning Paths](https://github.com/NirDiamant/Agent_Memory_Techniques/blob/main/docs/learning_path.md): Four progressive paths (Beginner, Intermediate, Advanced, Practitioner) through the 30 techniques.
+- [Learning Paths](https://github.com/NirDiamant/Agent_Memory_Techniques/blob/main/docs/learning_path.md): Four progressive paths (Beginner, Intermediate, Advanced, Practitioner) through the techniques.
 - [Architecture Overview](https://github.com/NirDiamant/Agent_Memory_Techniques/blob/main/docs/architecture.md): How the techniques compose into larger systems.
 
 ## Short-Term Memory Techniques (01-05)
@@ -20,7 +20,7 @@
 - [04 Summary Buffer Memory](https://github.com/NirDiamant/Agent_Memory_Techniques/tree/main/all_techniques/04_summary_buffer_memory): Hybrid. Summarize older turns, keep recent messages verbatim. Best of both.
 - [05 Token Buffer Memory](https://github.com/NirDiamant/Agent_Memory_Techniques/tree/main/all_techniques/05_token_buffer_memory): Trim to a strict token budget. Drop oldest messages first.
 
-## Long-Term Memory Techniques (06-11)
+## Long-Term Memory Techniques (06-11, 31)
 
 - [06 Vector Store Memory](https://github.com/NirDiamant/Agent_Memory_Techniques/tree/main/all_techniques/06_vector_store_memory): Embed past turns and retrieve by semantic similarity. Foundation for RAG-style memory.
 - [07 Entity Memory](https://github.com/NirDiamant/Agent_Memory_Techniques/tree/main/all_techniques/07_entity_memory): Extract named entities and store one structured record per entity, looked up by name.
@@ -28,6 +28,7 @@
 - [09 Episodic Memory](https://github.com/NirDiamant/Agent_Memory_Techniques/tree/main/all_techniques/09_episodic_memory): Group related turns into episodes. Index by time and topic.
 - [10 Semantic Memory](https://github.com/NirDiamant/Agent_Memory_Techniques/tree/main/all_techniques/10_semantic_memory): Extract standalone facts. Deduplicate, resolve conflicts, retrieve by similarity.
 - [11 Procedural Memory](https://github.com/NirDiamant/Agent_Memory_Techniques/tree/main/all_techniques/11_procedural_memory): Learn reusable procedures from successful task runs. Retrieve and adapt for new tasks.
+- [31 Persistent Graph Memory (HydraDB)](https://github.com/NirDiamant/Agent_Memory_Techniques/tree/main/all_techniques/31_persistent_graph_memory_hydradb): The knowledge-graph pattern from 08, stored in HydraDB and queried with Cypher. The graph survives a new client session.
 
 ## Cognitive Architecture Techniques (12-19)
 

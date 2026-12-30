@@ -1,12 +1,12 @@
 # Roadmap
 
-All 30 techniques are now implemented with full notebooks, per-technique READMEs, and enforced quality gates. This page shows where the project stands today and what's next.
+All 31 techniques are now implemented with full notebooks, per-technique READMEs, and enforced quality gates. This page shows where the project stands today and what's next.
 
 ## At a Glance
 
 | Area | Scope | Status |
 |------|-------|--------|
-| **Techniques** | 30 runnable notebooks + READMEs | Complete |
+| **Techniques** | 31 runnable notebooks + READMEs | Complete |
 | **Writing style** | Short sentences, active voice, explained jargon | Enforced via CI (`utils/validate_style.py`) |
 | **Notebook structure** | Every code cell has a markdown cell above it; no code cell over 60 lines | Enforced via CI (`utils/validate_cells.py`) |
 | **Taxonomy** | Short-term, long-term, cognitive, retrieval, frameworks, production | Complete, grouped in README |
@@ -26,7 +26,7 @@ Every notebook runs top-to-bottom today, but the outputs are not committed. A fr
 Each per-technique README will link to a Colab runner so a reader can try a technique without cloning.
 
 ### 3. "Which technique do I need?" decision tree
-The main README lists all 30 techniques grouped by type. A short decision tree (Mermaid) will help new readers jump straight to the right one based on their situation.
+The main README lists all 31 techniques grouped by type. A short decision tree (Mermaid) will help new readers jump straight to the right one based on their situation.
 
 ### 4. Cross-links between related techniques
 Each per-technique README will end with a "see also" block pointing to the 2-3 related techniques. The graph lives in the author's head today; this codifies it.
@@ -35,7 +35,7 @@ Each per-technique README will end with a "see also" block pointing to the 2-3 r
 Each technique README will include a small Mermaid diagram showing the data flow. Mermaid renders on GitHub and diffs cleanly, so contributors can update them in a PR.
 
 ### 6. Benchmarks against LoCoMo
-Technique 29 implements the LoCoMo benchmark. Running it against a subset of the other techniques and committing a `BENCHMARKS.md` turns the repo from "30 recipes" into "30 recipes with evidence".
+Technique 29 implements the LoCoMo benchmark. Running it against a subset of the other techniques and committing a `BENCHMARKS.md` turns the repo from a set of recipes into recipes with evidence.
 
 ### 7. CI polish
 The validate workflow runs on every push and PR. The next add is `nbqa ruff` on code cells and a weekly link checker.

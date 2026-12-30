@@ -143,6 +143,7 @@ flowchart LR
 
 - [**07 Entity Memory**](../07_entity_memory/) - Stores facts about individual entities without relationship structure.
 - [**24 Graph Memory (Graphiti)**](../24_graph_memory_graphiti/) - A production framework that builds temporal knowledge graphs from conversations.
+- [**31 Persistent Graph Memory (HydraDB)**](../31_persistent_graph_memory_hydradb/) - The same triple pattern, stored in a graph database and read with Cypher.
 - [**06 Vector Store Memory**](../06_vector_store_memory/) - Retrieves past exchanges by semantic similarity rather than graph traversal.
 - [**20 Memory Retrieval Patterns**](../20_memory_retrieval_patterns/) - Covers hybrid retrieval strategies that can combine graph and vector search.
 

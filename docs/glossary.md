@@ -48,6 +48,17 @@ The ability of an agent's memory to survive across independent sessions. When yo
 
 ---
 
+<a id="cypher"></a>
+### Cypher
+
+> **What is Cypher?**
+
+Cypher is a query language for graph databases. You name a pattern, such as a person who manages another person, and the database returns the matching nodes and edges. HydraDB speaks a subset of OpenCypher. Technique 31 uses that subset to read and write agent memory.
+
+**Related techniques:** [31 - Persistent Graph Memory (HydraDB)](../all_techniques/31_persistent_graph_memory_hydradb/)
+
+---
+
 <a id="embedding"></a>
 ### Embedding
 
@@ -92,6 +103,17 @@ A model of how memory retention decreases over time without reinforcement. Herma
 
 ---
 
+<a id="hydradb"></a>
+### HydraDB
+
+> **What is HydraDB?**
+
+HydraDB is an open-source graph database. It stores nodes and directed edges. You query it with Cypher over Bolt. Bolt is the binary protocol that official Neo4j drivers speak. Technique 31 uses HydraDB 0.5.0 as the store for knowledge-graph memory. The notebook keeps the predicate on one relationship type, `REL`, because a hop names a single type.
+
+**Related techniques:** [31 - Persistent Graph Memory (HydraDB)](../all_techniques/31_persistent_graph_memory_hydradb/), [08 - Knowledge Graph Memory](../all_techniques/08_knowledge_graph_memory/)
+
+---
+
 <a id="inner-monologue"></a>
 ### Inner Monologue
 
@@ -110,7 +132,7 @@ A mechanism introduced by MemGPT (now Letta) where the agent produces private re
 
 A graph data structure where nodes represent entities (people, concepts, objects) and edges represent relationships between them (e.g., "manages," "works_on," "is_located_in"). In agent memory, knowledge graphs enable structured reasoning about relationships. They support multi-hop queries ("Who manages the person who works on Project X?"). Knowledge graphs complement vector stores by capturing structure that flat text embeddings lose.
 
-**Related techniques:** 08 - Knowledge Graph Memory, [24 - Graph Memory with Graphiti](../all_techniques/24_graph_memory_graphiti/)
+**Related techniques:** 08 - Knowledge Graph Memory, [24 - Graph Memory with Graphiti](../all_techniques/24_graph_memory_graphiti/), [31 - Persistent Graph Memory (HydraDB)](../all_techniques/31_persistent_graph_memory_hydradb/)
 
 ---
 

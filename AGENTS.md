@@ -17,7 +17,7 @@ It is a **teaching repository, not a library.** There is no package to install.
 
 | Path | What lives there |
 | --- | --- |
-| `all_techniques/` | The 30 technique directories, numbered `01_` to `30_`. Each holds a notebook plus its own README. |
+| `all_techniques/` | The 31 technique directories, numbered `01_` to `31_`. Each holds a notebook plus its own README. |
 | `docs/` | `CONTENT_STANDARDS.md`, `glossary.md`, `learning_path.md`, `architecture.md`. |
 | `utils/` | Shared helpers imported across notebooks. |
 | `tests/` | Import and smoke tests. |
@@ -30,7 +30,7 @@ It is a **teaching repository, not a library.** There is no package to install.
 
 - **`docs/CONTENT_STANDARDS.md` is binding.** Short sentences, active voice, no marketing words, analogy first. Read it before writing any prose in this repository. It overrides your default writing style.
 - **One technique, one numbered directory**, containing the notebook and a README that covers what the technique is, when to use it, when not to, and a diagram.
-- **Numbering is meaningful.** `01`-`05` short-term, `06`-`11` long-term, `12`-`19` cognitive architectures, `20`-`23` retrieval and multi-agent, `24`-`27` frameworks, `28`-`30` evaluation and production. A new technique goes where it belongs in that progression.
+- **Numbering is meaningful.** `01`-`05` short-term, `06`-`11` long-term, `12`-`19` cognitive architectures, `20`-`23` retrieval and multi-agent, `24`-`27` frameworks, `28`-`30` evaluation and production. Technique 31 is another long-term notebook (persistent graph memory on HydraDB). It keeps its number so 01-30 stay put. A new technique goes where it belongs in that progression.
 - **Every new term goes in `docs/glossary.md`.**
 - **Update `llms.txt` and `README.md`** whenever you add, rename or remove a technique.
 - **Notebooks must run top to bottom** from a clean kernel. API keys come from the environment.

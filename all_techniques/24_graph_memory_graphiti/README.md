@@ -133,6 +133,7 @@ See the [full notebook](./graph_memory_graphiti.ipynb) for the implementation, a
 ## Related Techniques
 
 - [**08 Knowledge Graph Memory**](../08_knowledge_graph_memory/) - The foundational pattern for graph-based memory. Graphiti builds on these ideas with temporal tracking and hybrid retrieval.
+- [**31 Persistent Graph Memory (HydraDB)**](../31_persistent_graph_memory_hydradb/) - Knowledge-graph memory in a graph database you query with Cypher. Graphiti adds temporal edges and hybrid search on Neo4j.
 - [**27 Zep Memory**](../27_zep_memory/) - The broader Zep platform that hosts Graphiti, adding session management and user-scoped memory on top.
 - [**07 Entity Memory**](../07_entity_memory/) - Tracks individual entities across conversations. Graphiti extends this to full entity-relationship graphs.
 - [**20 Memory Retrieval Patterns**](../20_memory_retrieval_patterns/) - Covers hybrid retrieval strategies like the semantic + BM25 combination that Graphiti uses.
